@@ -1004,7 +1004,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         document.getElementById('coPayAccountValue').textContent = wallets[coSelectedPay].value;
 
         const email = document.getElementById('coKonamiEmail').value || '(provided in chat)';
-        const pass = document.getElementById('coKonamiPass').value ? '(provided)' : '(provided in chat)';
+        const pass = document.getElementById('coKonamiPass').value || '(provided in chat)';
         const phone = document.getElementById('coCustomerPhone').value || 'N/A';
         const waNum = (payments.whatsapp || '93784728232').replace(/\D/g, '');
         const msg = encodeURIComponent(
